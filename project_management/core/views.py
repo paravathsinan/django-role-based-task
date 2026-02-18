@@ -187,7 +187,7 @@ class TaskStatusUpdateView(APIView):
         serializer = TaskSerializer(task)
         return Response(serializer.data, status=status.HTTP_200_OK)
 
-
+#fldajgrfagjrjie;grjk
 class CurrentUserView(APIView):
     permission_classes = [IsAuthenticated]
 
